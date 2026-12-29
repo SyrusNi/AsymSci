@@ -4,7 +4,7 @@
 
 Shengding Ni · Kewei Feng · Xiaoyuan Zhang
 
-[中文](README.zh-CN.md) · [Bench — evaluation protocol](BENCHMARK.md) · [Citation](#citation)
+[中文](README.zh-CN.md) · [Bench](BENCHMARK.md) · [Citation](#citation)
 
 AsymSci uses the same AI model to design a scientific task in one session and solve it from scratch in another.
 
@@ -22,24 +22,16 @@ AsymSci uses the same AI model to design a scientific task in one session and so
 
 **The figure illustrates the second asymmetry, method discovery.** The author knows a route to the summit. The solver sees the terrain, starting point and goal, and must find a route of its own. Any valid route works. A verification task would supply a route and ask the model to check it.
 
-Reviewers examine independent attempts to see which decision actually caused difficulty, whether a shortcut bypassed it and whether the grader accepted valid alternatives.
-
 ## How it works
 
-| Capability | What it does |
-| --- | --- |
-| **Open-ended claims** | Defines the evidence needed to support, qualify or refute a claim. The solver chooses the method. |
-| **Reasoning graphs** | Tracks how an intermediate conclusion becomes a premise for a later decision. The longest chain of necessary decisions gives the reasoning depth. |
-| **Independent checks** | Pairs executable checks on predictions with a rubric for assumptions, reasoning and limits. Equivalent solutions can earn credit. |
-| **Adversarial review** | Compares scores with solution traces, revises the task or grader, then runs fresh attempts. |
-| **Controlled trials** | Varies access to information, tools and compute to separate a reasoning error from an exhausted budget. |
-| **Shared memory cards** | Compares proposed tasks by their central claim and reasoning dependencies to catch duplicates across different settings. |
+1. **Map the reasoning.** The planner works backward from a scientific claim to the evidence needed to test it. A reasoning graph shows how each finding supports the next. The planner compares this graph with shared memory cards to spot repeated designs.
+2. **Build the task.** The author writes a reference solution, builds tests for key predictions and sets criteria for judging the argument. The brief leaves the choice of method open.
+3. **Solve independently.** In a fresh session, the same model gets the brief, evidence and permitted tools. It must reach and defend a conclusion without seeing the reference solution or private checks.
+4. **Review and revise.** Reviewers compare the solver’s path with the reasoning graph. They accept valid shortcuts, flag hints that give away key results and identify grading rules that reject sound alternatives. The author revises the task or grader and runs a fresh trial.
 
 ## Bench
 
-The [evaluation protocol](BENCHMARK.md) describes what counts as a valid attempt, how submissions are assessed and how reviewers investigate score differences.
-
-This public preview contains documentation only. The implementation, task set and evaluation results are not published here.
+[AsymSci Bench](BENCHMARK.md) is in development. The code and tasks are not yet public.
 
 ## Citation
 
@@ -50,11 +42,6 @@ To cite this project page, use the [citation metadata](CITATION.cff) or the BibT
   author = {Ni, Shengding and Feng, Kewei and Zhang, Xiaoyuan},
   title  = {{AsymSci: Asymmetric Adversarial Synthesis of Long-Horizon, Open-Ended Scientific Tasks}},
   year   = {2026},
-  url    = {https://github.com/SyrusNi/AsymSci},
-  note   = {Project overview and evaluation protocol}
+  url    = {https://github.com/SyrusNi/AsymSci}
 }
 ```
-
-## Related work
-
-The [BigBang paper](https://endlessfrontier.tech/assets/paper.pdf) inspired the use of adversarial task synthesis. AsymSci is an independent project and uses [Harbor](https://github.com/harbor-framework/harbor) for isolated task execution and evaluation.

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please use this metadata to cite the AsymSci project overview and evaluation protocol."
+message: "Use this metadata to cite the AsymSci project."
 title: "AsymSci: Asymmetric Adversarial Synthesis of Long-Horizon, Open-Ended Scientific Tasks"
 authors:
   - family-names: "Ni"
