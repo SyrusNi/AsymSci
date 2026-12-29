@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please use this metadata to cite the AsymSci project overview and evaluation protocol."
+title: "AsymSci: Asymmetric Adversarial Synthesis of Long-Horizon, Open-Ended Scientific Tasks"
+authors:
+  - name: "SyrusNi"
+    website: "https://github.com/SyrusNi"
+url: "https://github.com/SyrusNi/AsymSci"
+date-released: "2026-12-29"
+abstract: "AsymSci studies how a model can design verifiable scientific tasks that require multiple dependent decisions when solved in a fresh session."
+keywords:
+  - scientific reasoning
+  - task synthesis
+  - long-horizon reasoning
+  - evaluation
