@@ -24,6 +24,8 @@ AsymSci uses the same AI model to design a scientific task in one session and so
 
 ## How it works
 
+![Plan the reasoning graph, build a task around one known route, solve it independently, and review the paths. If review reveals a problem, revise the task and try again.](assets/workflow.png)
+
 1. **Map the reasoning.** The planner works backward from a scientific claim to the evidence needed to test it. A reasoning graph shows how each finding supports the next. The planner compares this graph with shared memory cards to spot repeated designs.
 2. **Build the task.** The author writes a reference solution, builds tests for key predictions and sets criteria for judging the argument. The brief leaves the choice of method open.
 3. **Solve independently.** In a fresh session, the same model gets the brief, evidence and permitted tools. It must reach and defend a conclusion without seeing the reference solution or private checks.
@@ -38,10 +40,10 @@ AsymSci uses the same AI model to design a scientific task in one session and so
 To cite this project page, use the [citation metadata](CITATION.cff) or the BibTeX entry below.
 
 ```bibtex
-@misc{asymsci2026,
+@misc{asymsci2027,
   author = {Ni, Shengding and Feng, Kewei and Zhang, Xiaoyuan},
   title  = {{AsymSci: Asymmetric Adversarial Synthesis of Long-Horizon, Open-Ended Scientific Tasks}},
-  year   = {2026},
+  year   = {2027},
   url    = {https://github.com/SyrusNi/AsymSci}
 }
 ```

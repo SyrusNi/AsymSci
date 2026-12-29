@@ -24,6 +24,8 @@
 
 ## 工作流程
 
+![从推理图出发，构造任务，再由同一模型独立试做。审题者比对解题路径，发现问题时回到构题环节，修订后重新试做。](assets/workflow.png)
+
 1. **规划推理图。** 规划者从科学主张反推所需证据，画出各步结论之间的依赖关系，再对照共享记忆卡，找出背景不同却考查相同推理的选题。
 2. **构造任务。** 出题者编写参考解，为关键预测设计检验方法，为论证过程制定评分细则。题面明确要论证的目标，解法由求解者选择。
 3. **独立试做。** 同一个模型在新会话中只拿到题面、证据和允许使用的工具。它看不到参考解和隐藏检验，需要自行得出结论并给出论据。
@@ -38,10 +40,10 @@
 如需引用本项目主页，可使用[引用信息](CITATION.cff)或以下 BibTeX 条目。
 
 ```bibtex
-@misc{asymsci2026,
+@misc{asymsci2027,
   author = {Ni, Shengding and Feng, Kewei and Zhang, Xiaoyuan},
   title  = {{AsymSci: Asymmetric Adversarial Synthesis of Long-Horizon, Open-Ended Scientific Tasks}},
-  year   = {2026},
+  year   = {2027},
   url    = {https://github.com/SyrusNi/AsymSci}
 }
 ```

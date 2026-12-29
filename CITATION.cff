@@ -10,7 +10,19 @@ authors:
   - family-names: "Zhang"
     given-names: "Xiaoyuan"
 url: "https://github.com/SyrusNi/AsymSci"
-date-released: "2026-12-29"
+preferred-citation:
+  type: website
+  year: 2027
+  title: "AsymSci: Asymmetric Adversarial Synthesis of Long-Horizon, Open-Ended Scientific Tasks"
+  authors:
+    - family-names: "Ni"
+      given-names: "Shengding"
+      website: "https://github.com/SyrusNi"
+    - family-names: "Feng"
+      given-names: "Kewei"
+    - family-names: "Zhang"
+      given-names: "Xiaoyuan"
+  url: "https://github.com/SyrusNi/AsymSci"
 abstract: "AsymSci studies why a model may struggle to solve scientific tasks it can design. It examines three asymmetries between author and solver, pairing generation with identification, construction with method discovery, and verification with solution search."
 keywords:
   - scientific reasoning
