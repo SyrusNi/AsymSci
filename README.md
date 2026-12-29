@@ -2,17 +2,21 @@
 
 **Asymmetric adversarial synthesis of long-horizon, open-ended scientific tasks**
 
+SyrusNi · Kewei Feng · Xiaoyuan Zhang
+
 [中文](README.zh-CN.md) · [Bench — evaluation protocol](BENCHMARK.md) · [Citation](#citation)
 
-AsymSci studies scientific judgments that a model can verify more easily than it can make. The same AI model works in two independent sessions. The **author** designs a task, a reference solution and a way to check the answer. The **solver** gets only the task brief, the evidence and the permitted tools.
+AsymSci uses the same AI model to design a scientific task in one session and solve it from scratch in another.
 
-## The core idea
+## The core idea · Asymmetry
 
-Given a physical model, the author can simulate what an instrument would measure. Working backward from the measurements is harder. Several explanations may fit, and the solver must establish which of them the evidence can rule out.
+**Checking a solution can be easier than finding one.** The author starts with a solution, builds a task around it and decides how to test the key claims. The solver receives the task brief, evidence and permitted tools. The reference solution and private checks stay hidden.
 
-![The author generates observations from a known model. The solver sees the observations and must distinguish between competing models.](assets/asymmetry.png)
+![The author knows one route to the summit. Only the task passes to the solver, who must find a route independently.](assets/asymmetry.png)
 
-The author builds a task around this asymmetry. A reviewer then examines independent attempts for two kinds of failure. A shortcut can make the intended reasoning unnecessary. A rigid grader can reject a sound alternative. Either finding triggers revision and a fresh trial.
+This gap can persist even with identical tools and compute budgets. An author who knows the underlying mechanism can simulate measurements. A solver working backward from those measurements may have to distinguish several plausible mechanisms.
+
+Independent trials test whether the difficulty comes from the intended scientific judgment. Reviewers look for shortcuts and check that the grader accepts other valid routes to the goal.
 
 ## How it works
 
@@ -37,7 +41,7 @@ To cite this project page, use the [citation metadata](CITATION.cff) or the BibT
 
 ```bibtex
 @misc{asymsci2026,
-  author = {{SyrusNi}},
+  author = {{SyrusNi} and Feng, Kewei and Zhang, Xiaoyuan},
   title  = {{AsymSci: Asymmetric Adversarial Synthesis of Long-Horizon, Open-Ended Scientific Tasks}},
   year   = {2026},
   url    = {https://github.com/SyrusNi/AsymSci},
