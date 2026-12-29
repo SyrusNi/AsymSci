@@ -2,7 +2,7 @@
 
 **Asymmetric adversarial synthesis of long-horizon, open-ended scientific tasks**
 
-SyrusNi · Kewei Feng · Xiaoyuan Zhang
+Shengding Ni · Kewei Feng · Xiaoyuan Zhang
 
 [中文](README.zh-CN.md) · [Bench — evaluation protocol](BENCHMARK.md) · [Citation](#citation)
 
@@ -10,13 +10,19 @@ AsymSci uses the same AI model to design a scientific task in one session and so
 
 ## The core idea · Asymmetry
 
-**Checking a solution can be easier than finding one.** The author starts with a solution, builds a task around it and decides how to test the key claims. The solver receives the task brief, evidence and permitted tools. The reference solution and private checks stay hidden.
+**A model can design a task it struggles to solve.** Even with the same tools and compute budget, the author and solver start from different information. AsymSci explores three ways this can shape the difficulty of a task.
 
-![The author knows one route to the summit. Only the task passes to the solver, who must find a route independently.](assets/asymmetry.png)
+| Asymmetry | Task author | Independent solver |
+| --- | --- | --- |
+| **Generation and identification** | Generate observations from a known mechanism. | Infer which mechanisms are consistent with the observations. |
+| **Construction and discovery** | Design a task around a known method or representation. | Discover a useful method or representation from the task description. |
+| **Verification and search** | Check whether a proposed solution satisfies the constraints. | Find a solution that satisfies all the constraints. |
 
-This gap can persist even with identical tools and compute budgets. An author who knows the underlying mechanism can simulate measurements. A solver working backward from those measurements may have to distinguish several plausible mechanisms.
+![Method discovery. The author knows a route to the summit. The solver sees the terrain, starting point and goal, and explores possible routes.](assets/asymmetry.png)
 
-Independent trials test whether the difficulty comes from the intended scientific judgment. Reviewers look for shortcuts and check that the grader accepts other valid routes to the goal.
+**The figure illustrates the second asymmetry, method discovery.** The author knows a route to the summit. The solver sees the terrain, starting point and goal, and must find a route of its own. Any valid route works. A verification task would supply a route and ask the model to check it.
+
+Reviewers examine independent attempts to see which decision actually caused difficulty, whether a shortcut bypassed it and whether the grader accepted valid alternatives.
 
 ## How it works
 
@@ -41,7 +47,7 @@ To cite this project page, use the [citation metadata](CITATION.cff) or the BibT
 
 ```bibtex
 @misc{asymsci2026,
-  author = {{SyrusNi} and Feng, Kewei and Zhang, Xiaoyuan},
+  author = {Ni, Shengding and Feng, Kewei and Zhang, Xiaoyuan},
   title  = {{AsymSci: Asymmetric Adversarial Synthesis of Long-Horizon, Open-Ended Scientific Tasks}},
   year   = {2026},
   url    = {https://github.com/SyrusNi/AsymSci},

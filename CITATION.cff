@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "Please use this metadata to cite the AsymSci project overview and evaluation protocol."
 title: "AsymSci: Asymmetric Adversarial Synthesis of Long-Horizon, Open-Ended Scientific Tasks"
 authors:
-  - name: "SyrusNi"
+  - family-names: "Ni"
+    given-names: "Shengding"
     website: "https://github.com/SyrusNi"
   - family-names: "Feng"
     given-names: "Kewei"
@@ -10,7 +11,7 @@ authors:
     given-names: "Xiaoyuan"
 url: "https://github.com/SyrusNi/AsymSci"
 date-released: "2026-12-29"
-abstract: "AsymSci studies the asymmetry between verifying a known solution and discovering one independently. The same model designs and solves long-horizon scientific tasks in separate sessions."
+abstract: "AsymSci studies why a model may struggle to solve scientific tasks it can design. It examines three asymmetries between author and solver, pairing generation with identification, construction with method discovery, and verification with solution search."
 keywords:
   - scientific reasoning
   - task synthesis
